@@ -1,0 +1,7 @@
+runtime/
+*.sqlite
+*.sqlite-*
+node_modules/
+.env*
+*.log
+dist/.openai/
